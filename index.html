@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hello App</title>
+
+
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+        }
+
+
+
+        button {
+
+            padding: 12px 24px;
+
+            font-size: 18px;
+
+            cursor: pointer;
+
+        }
+
+
+
+        #message {
+
+            margin-top: 20px;
+
+            font-size: 28px;
+
+            font-weight: bold;
+
+            color: green;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>GitHub Pages Hello App</h1>
+
+
+
+    <button id="helloButton">Click Me</button>
+
+
+
+    <div id="message"></div>
+
+
+
+    <script>
+
+        document
+
+            .getElementById("helloButton")
+
+            .addEventListener("click", () => {
+
+                document.getElementById("message").textContent = "Hello";
+
+            });
+
+    </script>
+
+</body>
+
+</html>
